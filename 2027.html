@@ -5,28 +5,49 @@
 h1{
   background-color:lightblue;
   text-align:center;
+  padding:10px;
 }
 form{
   width:90%;
-  margin:auto;
+  max-width:500px;
+  margin:20px auto;
   border:1px solid gray;
-  padding:10px;
+  padding:15px;
   border-radius:10px;
+  background:#f9f9f9;
+}
+label{
+  font-weight:bold;
+}
+input, select, textarea{
+  width:95%;
+  padding:8px;
+  margin-top:5px;
+  border:1px solid #ccc;
+  border-radius:5px;
 }
 button{
   background-color:blue;
   color:white;
-  padding:8px;
+  padding:10px 20px;
   border:none;
   border-radius:5px;
+  cursor:pointer;
+  width:100%;
+}
+button:hover{
+  background-color:darkblue;
 }
 </style>
 </head>
 <body>
 <h1>student registration page for <big>GMP</big> students</h1>
 
-<!-- Yaha email apna wala dalna -->
-<form action="https://formspree.io/f/mqpbglqk" method="POST"> 
+<form action="https://formsubmit.co/bhuvansinghthakur89@gmail.com" method="POST"> 
+
+<!-- Ye 2 line jaruri hain -->
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://google.com">
 
 <label>enter your name</label><br>
 <input type="text" name="name" placeholder="name" required><br><br>
