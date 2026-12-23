@@ -1,37 +1,55 @@
-<! DOCTYPE html>
-  <html>
-    <head><title>gmp chamba</title>
-    <style>
-    h1{
-      background-color:lightblue;
-    }
-    </style>
-    </head>
-    <body>
-    <h1 style="text-align:center" >student registration page for<big> GMP</big> students</h1>
-    
-    <form action="/action.php"> 
-    
-<pre>enter your name
-<input type="text" placeholder=name></pre>    
-    <pre>enter your rollno
-<input type="digit" placeholder=rollno></pre>
+<!DOCTYPE html>
+<html>
+<head><title>gmp chamba</title>
+<style>
+h1{
+  background-color:lightblue;
+  text-align:center;
+}
+form{
+  width:90%;
+  margin:auto;
+  border:1px solid gray;
+  padding:10px;
+  border-radius:10px;
+}
+button{
+  background-color:blue;
+  color:white;
+  padding:8px;
+  border:none;
+  border-radius:5px;
+}
+</style>
+</head>
+<body>
+<h1>student registration page for <big>GMP</big> students</h1>
 
-<pre>enter your password  
-<input type="text" placeholder=password ></pre>
-  
-  <input type="radio" value="semester">semester system examination  
-  
-<p>select your city  <select name="city">
-  
-  <option > chamba</option>
+<!-- Yaha email apna wala dalna -->
+<form action="https://formspree.io/f/mqpbglqk" method="POST"> 
+
+<label>enter your name</label><br>
+<input type="text" name="name" placeholder="name" required><br><br>
+
+<label>enter your rollno</label><br>
+<input type="number" name="rollno" placeholder="rollno" required><br><br>
+
+<label>enter your password</label><br>
+<input type="password" name="password" placeholder="password"><br><br>
+
+<input type="radio" name="system" value="semester"> semester system examination <br><br>
+
+<label>select your city</label> 
+<select name="city">
+  <option>chamba</option>
   <option>kangra</option>
-  <option > kullu</option>
-  </select>
-  <br>
-  <pre>enter your exprience</pre>
-  <textarea name="feedback" rows="5" placeholder="enter your exprience toward our collage"></textarea></br>
-  <button type="sumbit" "background-color:blue">sumbit</button>
-  </form>
-    </body>
-    </html>
+  <option>kullu</option>
+</select><br><br>
+
+<label>enter your experience</label><br>
+<textarea name="feedback" rows="4" placeholder="enter your experience toward our college"></textarea><br><br>
+
+<button type="submit">submit</button>
+</form>
+</body>
+</html>
